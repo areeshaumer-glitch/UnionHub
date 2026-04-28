@@ -15,7 +15,6 @@ backend/.env
 backend/data
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -24,3 +23,4 @@ backend/data
 *.njsproj
 *.sln
 *.sw?
+config.bat
